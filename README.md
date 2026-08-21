@@ -136,9 +136,9 @@ module Clicks = {
 };
 
 
-/* Clicks.resolver now infers SchemaTypes.Mutation.clicksCount type */
+/* Clicks.resolver now infers SchemaTypes.Mutation.click type */
 let mutationResolvers =
-  SchemaTypes.Mutation.t(~clicks=Clicks.resolver, ());
+  SchemaTypes.Mutation.t(~click=Clicks.resolver, ());
 
 let resolvers = SchemaTypes.t(~mutation, ());
 
